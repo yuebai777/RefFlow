@@ -10,7 +10,8 @@
 1. [`GOAL.md`](./GOAL.md) — 北极星目标、内存/性能硬指标、非目标与验收标准。
 2. [`PLAN.md`](./PLAN.md) — 分阶段里程碑（M0–M8）、勾选进度与每阶段验证命令。
 3. [`DONE.md`](./DONE.md) — 已完成工作台账、关键技术决策（ADR）与验证证据。
-4. [`docs/LEGACY_SPEC.md`](./docs/LEGACY_SPEC.md) — 原 Electron 版（4,220 行 `index.html` + `main.js`）完整功能、Schema、快捷键与待修已知 Bug 蒸馏手册。**禁止直接全量盲读 `index.html`**，先查 `docs/LEGACY_SPEC.md`，确有细节疑问再按行切片查阅。
+4. [`docs/LEGACY_SPEC.md`](./docs/LEGACY_SPEC.md) — 原 Electron 版功能、Schema、快捷键与待修已知 Bug 蒸馏手册。
+5. [`RELEASE_PLAN.md`](./RELEASE_PLAN.md) — 版本号同步、代码门禁、打包三件套（`Setup.exe` / `portable.zip` / `RefFlow.exe`）与 GitHub Release 发布标准 SOP。
 
 ## 2. 技术栈与目标目录结构
 
