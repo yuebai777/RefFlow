@@ -6,7 +6,8 @@
 
 ## 📦 下载与运行（Windows x64）
 
-- **绿色免安装便携包（推荐）**：下载 `RefFlow-v2.0.0-win-x64-portable.zip`（约 **5.7 MB**），解压后双击 `RefFlow.exe` 即可直接运行，无需安装、无需联网。
+- **标准安装程序（带桌面快捷方式与卸载项）**：下载 `RefFlow-v2.0.0-win-x64-Setup.exe`（约 **5.9 MB**），双击一路下一步即可完成安装（支持普通用户权限免管理员安装）。
+- **绿色免安装便携包**：下载 `RefFlow-v2.0.0-win-x64-portable.zip`（约 **5.7 MB**），解压后双击 `RefFlow.exe` 即可直接运行，无需安装、无需联网。
 - **单文件直运行**：也可直接下载 `RefFlow.exe`（约 **13.4 MB**）放任意目录运行。
 - **数据存储路径**：配置与统计默认保存于 `%APPDATA%\RefFlow\data.json`，缩略图缓存于 `%LOCALAPPDATA%\RefFlow\thumbs\`。
 
