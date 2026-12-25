@@ -1,8 +1,16 @@
 node_modules/
 
+# Rust build artifacts
+/target/
+
 # 打包输出文件夹 (exe 文件不放在代码库里)
 dist/
 release/
+
+# IDE & 工具缓存目录
+.vs/
+.codegraph/
+.omo/
 
 # 系统生成文件
 .DS_Store
